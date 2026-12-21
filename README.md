@@ -1,8 +1,15 @@
-# A1 Tax Consultant — Business Website
+# A1 Tax Consultant — Client Website
 
-A responsive, SEO-ready multi-page website built for **A1 Tax Consultant** (by Priyanjali Gupta), a tax, accounting, and business licensing consultancy in Nanak Nagar, Jammu.
+> **Client Work** — Designed, developed, and deployed by **Krish Mahajan** for **A1 Tax Consultant** (Priyanjali Gupta), a tax, accounting, and business licensing consultancy in Nanak Nagar, Jammu.
 
 **Live Website:** https://a1taxconsultant.netlify.app/
+
+## Project Scope & Deliverables
+
+- **End-to-End Web Development:** Responsive multi-page business website tailored to the client's brand, services, and local clientele.
+- **Lead Generation & Client Flow:** Direct WhatsApp consultation CTAs, interactive service inquiry prompts, and contact/thank-you pages.
+- **SEO & Local Discovery:** Structured JSON-LD (`AccountingService`) schema, canonical URLs, `robots.txt`, and `sitemap.xml`.
+- **Deployment & Maintenance:** Hosted on Netlify with custom maintenance page support.
 
 ## Pages & Features
 
@@ -41,3 +48,4 @@ Open `index.html` directly in a browser or serve the folder with any static serv
 ```bash
 python3 -m http.server 8000
 ```
+
