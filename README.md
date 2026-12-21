@@ -2,7 +2,7 @@
 
 > **Client Work** — Designed, developed, and deployed by **Krish Mahajan** for **A1 Tax Consultant** (Priyanjali Gupta), a tax, accounting, and business licensing consultancy in Nanak Nagar, Jammu.
 
-**Live Website:** https://a1taxconsultant.netlify.app/
+**Live Website:** https://a1taxconsultant.netlify.app/ *(Currently deployed via Netlify while the client is in the process of acquiring a custom domain.)*
 
 ## Project Scope & Deliverables
 
